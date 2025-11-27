@@ -108,5 +108,8 @@ def get_package_action_intents(package_name: str) -> list[str]:
     return result
 
 
-if __name__ == "__main__":
+def main():
     mcp.run(transport="stdio")
+
+if __name__ == "__main__":
+    main()
